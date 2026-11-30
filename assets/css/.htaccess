@@ -1,0 +1,6 @@
+# giscus loads this public theme inside its own cross-origin iframe.
+<IfModule mod_headers.c>
+    <Files "giscus.css">
+        Header always set Access-Control-Allow-Origin "https://giscus.app"
+    </Files>
+</IfModule>
