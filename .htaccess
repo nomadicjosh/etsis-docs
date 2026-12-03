@@ -1,2 +1,5 @@
 RewriteEngine On
+# Keep repository metadata and private dotfiles outside the static site.
+RewriteRule (^|/)\.(?!well-known(?:/|$)) - [R=404,L,NC]
+RewriteRule \.md$ - [R=404,L,NC]
 RewriteRule ^ - [L]
